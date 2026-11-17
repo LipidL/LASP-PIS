@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "generated_utc": "2026-11-17T06:35:58Z",
+  "git": {
+    "sha": "e2994c989f91e5fa592df6f5b65c8342adb9369d",
+    "dirty": true
+  },
+  "environment": {
+    "name": "NVIDIA GeForce RTX 5080",
+    "compute_capability": "12.0",
+    "memory_bytes": 17094475776,
+    "clock_khz": 2617000,
+    "memory_clock_khz": 15001000,
+    "sms": 84,
+    "driver_cuda": 13030,
+    "driver_version": "13.3",
+    "runtime_cuda": 13050,
+    "runtime_version": "13.5"
+  },
+  "environment_class": "sm120-nvidia-geforce-rtx-5080-cuda13.5",
+  "cases": {
+    "mace/mh1/512": {
+      "median_ms": 5.850702999999999,
+      "p95_ms": 6.044633,
+      "atoms": 512,
+      "fixture_sha256": "b3b24a87aaab590a86db7ec38205dee452cafd17f19d285a823533b97213e7c1",
+      "model_sha256": "ec00a2705854622fbbd898ccfb7701072fcd674709102d009fb919c1b8cc5dde",
+      "record_sha256": "5d2b4420be6e46044e1527607e365744967f4b2b7abf4e81d51827717f8f354c"
+    },
+    "mace/mh1/64": {
+      "median_ms": 1.954609,
+      "p95_ms": 2.187037,
+      "atoms": 64,
+      "fixture_sha256": "7ea0a449b983af09cdf88a4e955238d0e31dd814fb350523ff9f46f17ce1e74a",
+      "model_sha256": "ec00a2705854622fbbd898ccfb7701072fcd674709102d009fb919c1b8cc5dde",
+      "record_sha256": "45f47935127dc9f37d09a809cb3b22371ee7328d385f56ec40a57b3810e9f6c4"
+    },
+    "mace/mh1/8": {
+      "median_ms": 1.8001895,
+      "p95_ms": 1.948392,
+      "atoms": 8,
+      "fixture_sha256": "4216d12fb87cb0bd0f1a69ad40f970f0d304c75ef68b41827d4a5ef46c461858",
+      "model_sha256": "ec00a2705854622fbbd898ccfb7701072fcd674709102d009fb919c1b8cc5dde",
+      "record_sha256": "a9acea711a7449c59cfdec9906700c302bbf99cee56d7852d6a76423078ea121"
+    }
+  }
+}
