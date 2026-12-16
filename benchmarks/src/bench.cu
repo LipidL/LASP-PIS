@@ -214,13 +214,16 @@ void write_device(std::ostream& out) {
     lapis::check(cudaGetDevice(&device));
     cudaDeviceProp prop{};
     lapis::check(cudaGetDeviceProperties(&prop, device));
+    int clock_khz = 0, memory_clock_khz = 0;
+    lapis::check(cudaDeviceGetAttribute(&clock_khz, cudaDevAttrClockRate, device));
+    lapis::check(cudaDeviceGetAttribute(&memory_clock_khz, cudaDevAttrMemoryClockRate, device));
     int driver = 0, runtime = 0;
     lapis::check(cudaDriverGetVersion(&driver));
     lapis::check(cudaRuntimeGetVersion(&runtime));
     out << "\"device\":{\"name\":\"" << escape(prop.name) << "\""
         << ",\"compute_capability\":\"" << prop.major << "." << prop.minor << "\""
-        << ",\"memory_bytes\":" << prop.totalGlobalMem << ",\"clock_khz\":" << prop.clockRate
-        << ",\"memory_clock_khz\":" << prop.memoryClockRate
+        << ",\"memory_bytes\":" << prop.totalGlobalMem << ",\"clock_khz\":" << clock_khz
+        << ",\"memory_clock_khz\":" << memory_clock_khz
         << ",\"sms\":" << prop.multiProcessorCount << ",\"driver_cuda\":" << driver
         << ",\"driver_version\":\"" << version_text(driver) << "\""
         << ",\"runtime_cuda\":" << runtime << ",\"runtime_version\":\"" << version_text(runtime)
