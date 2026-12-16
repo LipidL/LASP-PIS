@@ -223,9 +223,8 @@ void write_device(std::ostream& out) {
     out << "\"device\":{\"name\":\"" << escape(prop.name) << "\""
         << ",\"compute_capability\":\"" << prop.major << "." << prop.minor << "\""
         << ",\"memory_bytes\":" << prop.totalGlobalMem << ",\"clock_khz\":" << clock_khz
-        << ",\"memory_clock_khz\":" << memory_clock_khz
-        << ",\"sms\":" << prop.multiProcessorCount << ",\"driver_cuda\":" << driver
-        << ",\"driver_version\":\"" << version_text(driver) << "\""
+        << ",\"memory_clock_khz\":" << memory_clock_khz << ",\"sms\":" << prop.multiProcessorCount
+        << ",\"driver_cuda\":" << driver << ",\"driver_version\":\"" << version_text(driver) << "\""
         << ",\"runtime_cuda\":" << runtime << ",\"runtime_version\":\"" << version_text(runtime)
         << "\"}";
 }
